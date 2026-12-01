@@ -123,6 +123,19 @@
   "payments": {},
   "audit": [
     {
+      "id": "e553c5c4725afdf7",
+      "timestamp": "2026-12-01T18:49:01.744Z",
+      "actorEmail": "bot",
+      "actorRole": "SYSTEM",
+      "action": "license.rebind",
+      "target": "6288704756515",
+      "result": "success",
+      "metadata": {
+        "device": "ca74337e486bde53",
+        "reason": "device-changed"
+      }
+    },
+    {
       "id": "0d032ac2a33f9513",
       "timestamp": "2026-11-29T01:01:47.915Z",
       "actorEmail": "bot",
@@ -841,13 +854,13 @@
     }
   ],
   "meta": {
-    "lastSyncAt": "2026-11-29T01:01:47.915Z",
+    "lastSyncAt": "2026-12-01T18:49:01.745Z",
     "lastCommitSha": null
   },
   "licenseDevices": {
     "6288704756515": {
-      "d": "5497342a6b8e3c2b9927150d972a4e79ed9e71a2b7ef84f8397e35d993d83c64",
-      "at": "2026-11-29T01:01:47.915Z",
+      "d": "ca74337e486bde53c5173a3fb26a545478a096b33a8318c9f11114d22addad34",
+      "at": "2026-12-01T18:49:01.744Z",
       "accountId": "A7KQ2M9X4P8L6T3Z1R5N"
     },
     "6285185072682": {
